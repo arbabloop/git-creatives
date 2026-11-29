@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arbabur Rahman — Portfolio</title>
+  <meta name="description" content="Portfolio of Arbabur Rahman — project manager and agile practitioner (PMP, PSM, ICP-ACC, ITIL)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">AR<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle color theme">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Arbabur Rahman<span class="accent">.</span></h1>
+      <p class="tagline">I lead projects that deliver — <span id="rotator">on time</span>.</p>
+      <p class="lead">
+        Project manager and agile practitioner — PMP, PSM, ICP-ACC and ITIL
+        certified. I help teams plan clearly, work in agile ways and deliver
+        reliable outcomes.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2><span class="num">01</span> About me</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I'm Arbabur — I bring structure to complex projects. My work sits where
+            traditional project management meets agile delivery: setting clear goals,
+            coaching teams, and keeping IT services running smoothly.
+          </p>
+          <p>
+            I combine PMI-style planning and risk management with Scrum and agile
+            coaching, and ITIL service-management practice, to match the approach
+            to the work.
+          </p>
+          <h3>Certifications</h3>
+          <ul class="certs">
+            <li><strong>PMP</strong><span>Project Management Professional · PMI</span></li>
+            <li><strong>PSM</strong><span>Professional Scrum Master · Scrum.org</span></li>
+            <li><strong>ICP-ACC</strong><span>Agile Certified Coach · ICAgile</span></li>
+            <li><strong>ITIL</strong><span>IT Service Management · PeopleCert/AXELOS</span></li>
+          </ul>
+          <h3>What I do</h3>
+          <ul class="skills">
+            <li>Project &amp; programme delivery</li><li>Scrum &amp; agile</li>
+            <li>Agile coaching</li><li>IT service management</li>
+            <li>Stakeholder management</li><li>Risk management</li>
+            <li>Planning &amp; scheduling</li><li>Team leadership</li>
+          </ul>
+        </div>
+        <div class="avatar" aria-hidden="true">
+          <div class="avatar-inner">AR</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <h2><span class="num">02</span> Selected projects</h2>
+      <div class="projects">
+        <article class="card">
+          <div class="card-top"><span class="folder">▢</span>
+            <a href="https://github.com/arbabloop/git-creatives" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
+          <h3>git-creatives</h3>
+          <p>A playground repository for experimenting with Git workflows, branching and creative coding ideas.</p>
+          <ul class="tags"><li>Git</li><li>Python</li></ul>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="folder">▢</span><a href="#" aria-label="Link">↗</a></div>
+          <h3>Personal Portfolio</h3>
+          <p>This site — a fast, responsive, dependency-free portfolio with light and dark themes.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="folder">▢</span><a href="#" aria-label="Link">↗</a></div>
+          <h3>Project Three</h3>
+          <p>A delivery you're proud of: the goal, your role, the team size and the result (e.g. "shipped 2 weeks early").</p>
+          <ul class="tags"><li>Agile</li><li>Scrum</li></ul>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="folder">▢</span><a href="#" aria-label="Link">↗</a></div>
+          <h3>Project Four</h3>
+          <p>Another highlight — a transformation, a migration or a service improvement, with a measurable outcome.</p>
+          <ul class="tags"><li>ITIL</li><li>PMP</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2><span class="num">03</span> Experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2024 — Present</span>
+          <h3>Your Role · <span class="org">Company</span></h3>
+          <p>What you do and the impact you've had. Keep it to one or two lines.</p>
+        </li>
+        <li>
+          <span class="when">2022 — 2024</span>
+          <h3>Previous Role · <span class="org">Company</span></h3>
+          <p>Key responsibilities, projects shipped, and technologies used.</p>
+        </li>
+        <li>
+          <span class="when">2018 — 2022</span>
+          <h3>Degree · <span class="org">University</span></h3>
+          <p>Field of study, notable coursework or achievements.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2><span class="num">04</span> Let's talk</h2>
+      <p>Looking for someone to lead a project or coach a team? My inbox is always open.</p>
+      <a class="btn primary big" href="mailto:hello@example.com">Say hello</a>
+      <ul class="socials">
+        <li><a href="https://github.com/arbabloop" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/arbabur-rahman-pmp-psm-icp-acc-itil-2b42195/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener">X / Twitter</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Arbabur Rahman. Built by hand.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
