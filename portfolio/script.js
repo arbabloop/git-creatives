@@ -12,7 +12,7 @@ document.getElementById('theme-toggle').addEventListener('click', () => {
 });
 
 // Rotating words in the hero tagline
-const words = ['clean code', 'thoughtful design', 'useful tools', 'creative ideas'];
+const words = ['on time', 'with agile teams', 'with clear goals', 'with less risk'];
 const rotator = document.getElementById('rotator');
 let i = 0;
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
